@@ -10,6 +10,7 @@ function translate() {
   document.querySelectorAll('[data-lang]').forEach(button => { button.classList.toggle('active', button.dataset.lang === language); button.setAttribute('aria-pressed', String(button.dataset.lang === language)); });
   document.querySelector('#registration-guide').href = 'https://github.com/CrimsonCrossBunker/CCB-MOD/blob/main/docs/register.' + language + '.md';
   document.querySelectorAll('a[href^="./"]').forEach(link => { link.href = './?lang=' + language; });
+  document.querySelectorAll('[data-href-zh]').forEach(link => { link.href = link.dataset[language === 'en' ? 'hrefEn' : 'hrefZh']; });
 }
 document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => {
   language = button.dataset.lang;

@@ -1,14 +1,26 @@
 const messages = {
   'zh-Hans': {
-    mainSite: '主站', docs: '文档', guide: '数据百科', contribute: '申请收录',
+    mainSite: '主站', docs: '文档', luaDocs: 'Lua v1 文档', guide: '数据百科', contribute: '申请收录',
     title: '寻找并安装 CCB MOD', intro: '这里同时收录 CCB 维护的外部 MOD 和作者自行维护的社区 MOD。',
     searchLabel: '搜索 MOD', search: '搜索名称、ID、简介或作者', all: '全部', maintained: 'CCB 维护', community: '民间维护',
-    startPlaying: '下载启动器 / 安装说明', howToPlay: '安装了，怎样开始玩？',
+    startPlaying: '下载启动器 / 安装说明', luaQuickstart: 'Lua Platform v1 入门', howToPlay: '安装了，怎样开始玩？',
     play1: '在启动器选择 CCB，安装与你选的 MOD 对应的完整 Candidate 版本。',
     play2: '打开 MOD 标签，选择 CCB 维护或民间维护，查看适配版本后安装。',
     play3: '启动游戏，创建新世界，在 MOD 列表里启用已安装的 MOD，再创建角色。安装不等于启用。',
     play4: '按每张卡片里的“怎么玩”确认效果。不要直接在重要存档里试装或移除 MOD。',
     trust: 'Lua MOD 是受信任的本地代码，不是安全沙箱。只安装你信任的来源；“收录”和“已验证”都不代表安全保证。',
+    devDocs: '想自己制作 CCB MOD？Lua Platform v1 开发文档',
+    devFormat: 'CCB 标准 MOD 格式为 Lua Platform v1（入口 main.lua + 可选 mod.lua 的 ccb.ModDefinition，lua_api: 1）；modinfo.json 仅保留用于历史纯静态数据兼容，EOC 与 Lua v5 已退役。',
+    docQuickstartGroup: '快速入门与架构：', docOverview: '从零到运行（Quickstart）', docLifecycle: '两阶段生命周期与运行时架构',
+    docCookbookGroup: 'Cookbook 实战指南：',
+    docCookItems: '物品、护甲、多口袋与配方/建造', docCookActive: '主动道具、增益效果、突变、CBM、法术与定时任务',
+    docCookMonsters: '怪物、特殊攻击、掉落组与地图生成', docCookDialogue: 'NPC 对话树、阵营、营地与任务',
+    docCookHooks: '事件钩子、交互拦截、持久状态与多人协同', docCookMigration: 'CDDA JSON + EOC 迁入 CCB Lua 速查表',
+    docRefGroup: '七卷 API 参考：',
+    docRefEntry: '入口与核心类型', docRefContent: '内容定义与构建器 (ccb.content)',
+    docRefRuntime: '运行时与事件钩子 (ccb.runtime)', docRefServices: '领域服务接口 (ccb.services)',
+    docRefDialogue: 'NPC 对话系统 (ccb.dialogue)', docRefState: '状态、任务与界面表现',
+    docRefIndex: '完整类与函数索引',
     sort: '排序', recent: '最近更新', byName: '名称', retry: '重新加载', details: '版本、作者与适配信息', playNotes: '怎么玩：',
     communityEmpty: '暂时还没有作者提交并通过审核的民间 MOD。你的 MOD 可以成为第一批。', count: '显示 {n} / {total} 个 MOD', noLua: '不要求 Lua',
     loading: '正在读取 MOD 列表……', empty: '没有符合条件的 MOD。', failed: 'MOD 列表读取失败，请稍后重试。',
@@ -18,15 +30,27 @@ const messages = {
     passed: '已验证', failedStatus: '验证失败', notTested: '未验证'
   },
   en: {
-    mainSite: 'Main site', docs: 'Docs', guide: 'Game data', contribute: 'Submit a MOD',
+    mainSite: 'Main site', docs: 'Docs', luaDocs: 'Lua v1 Docs', guide: 'Game data', contribute: 'Submit a MOD',
     title: 'Find and install CCB MODs', intro: 'Browse external MODs maintained by CCB and community MODs maintained by their authors.',
     searchLabel: 'Search MODs', search: 'Search names, descriptions, or authors', all: 'All', maintained: 'CCB maintained', community: 'Community',
-    startPlaying: 'Get the launcher / Installation guide', howToPlay: 'Installed — how do I play?',
+    startPlaying: 'Get the launcher / Installation guide', luaQuickstart: 'Lua Platform v1 Quickstart', howToPlay: 'Installed — how do I play?',
     play1: 'Select CCB in the launcher and install the exact Candidate version supported by your MOD.',
     play2: 'Open the MOD tab, choose CCB maintained or Community, check compatibility, then install.',
     play3: 'Launch the game, create a new world, enable the installed MODs in its MOD list, then create a character. Installed does not mean enabled.',
     play4: 'Follow each card’s How to play instructions to check the result. Do not test adding or removing MODs on important saves.',
     trust: 'Lua MODs run trusted local code, not in a security sandbox. Only install sources you trust; listing and verification are not safety guarantees.',
+    devDocs: 'Building a CCB MOD? Lua Platform v1 documentation',
+    devFormat: 'Lua Platform v1 (main.lua + optional mod.lua ccb.ModDefinition, lua_api: 1) is the standard CCB MOD format. modinfo.json is retained only for legacy static-data compatibility; EOC and Lua v5 are retired.',
+    docQuickstartGroup: 'Quickstart & Architecture: ', docOverview: 'Quickstart', docLifecycle: 'Two-Stage Lifecycle & Runtime Architecture',
+    docCookbookGroup: 'Cookbooks: ',
+    docCookItems: 'Items, Armor, Multi-Pockets, Recipes & Construction', docCookActive: 'Active Items, Effects, Mutations, CBMs, Spells & Tasks',
+    docCookMonsters: 'Monsters, Special Attacks, Item Groups & Mapgen', docCookDialogue: 'NPC Dialogue Trees, Factions, Camps & Missions',
+    docCookHooks: 'Event Hooks, Interception, State & Co-op Multiplayer', docCookMigration: 'Migrating CDDA JSON + EOC to CCB Lua Platform v1',
+    docRefGroup: '7-Volume API Reference: ',
+    docRefEntry: 'Entrypoint and Core Types', docRefContent: 'Content Definitions and Builders (ccb.content)',
+    docRefRuntime: 'Runtime and Event Hooks (ccb.runtime)', docRefServices: 'Domain Services (ccb.services)',
+    docRefDialogue: 'NPC Dialogue System (ccb.dialogue)', docRefState: 'State, Tasks, and Presentation',
+    docRefIndex: 'Complete Class and Function Index',
     sort: 'Sort', recent: 'Recently updated', byName: 'Name', retry: 'Reload', details: 'Version, credits and compatibility', playNotes: 'How to play: ',
     communityEmpty: 'No author-submitted community MODs have been approved yet. Yours could be among the first.', count: 'Showing {n} / {total} MODs', noLua: 'Lua not required',
     loading: 'Loading the MOD catalog…', empty: 'No MODs match these filters.', failed: 'The MOD catalog could not be loaded. Try again later.',
@@ -62,6 +86,7 @@ function translate(root = document) {
   });
   document.querySelector('#play-link').href = 'https://crimsoncrossbunker.github.io/' + (language === 'en' ? 'en/' : '') + 'mods';
   document.querySelectorAll('a[href^="submit.html"]').forEach(a => { a.href = 'submit.html?lang=' + language; });
+  document.querySelectorAll('[data-href-zh]').forEach((node) => { node.href = node.dataset[language === 'en' ? 'hrefEn' : 'hrefZh']; });
 }
 
 function render() {
