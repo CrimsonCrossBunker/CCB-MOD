@@ -43,5 +43,29 @@ Registration instructions:
 - [简体中文](docs/register.zh-Hans.md)
 - [English](docs/register.en.md)
 
+## MOD Format & Documentation / MOD 格式与开发文档
+
+**`Lua Platform v1`** (`main.lua` + optional `mod.lua` `ccb.ModDefinition`, `lua_api: 1`) is the standard CCB MOD format. `modinfo.json` is retained only for legacy static-data compatibility; EOC and Lua v5 are retired.
+
+**`Lua Platform v1`**（入口 `main.lua` + 可选 `mod.lua` 的 `ccb.ModDefinition`，`lua_api: 1`）是标准 CCB MOD 格式。`modinfo.json` 仅保留用于历史纯静态数据兼容；EOC 与旧版 Lua v5 已退役。
+
+- Quickstart / 快速入门：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/overview/)
+- Two-Stage Lifecycle & Runtime Architecture / 两阶段生命周期与运行时架构：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/lifecycle-and-architecture/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/lifecycle-and-architecture/)
+- Cookbooks / 实战指南：
+  - Items, Armor, Multi-Pockets, Recipes & Construction / 物品、护甲、多口袋与配方/建造：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/items-and-recipes/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/items-and-recipes/)
+  - Active Items, Effects, Mutations, CBMs, Spells & Tasks / 主动道具、增益效果、突变、CBM、法术与定时任务：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/active-items-buffs-and-tasks/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/active-items-buffs-and-tasks/)
+  - Monsters, Special Attacks, Item Groups & Mapgen / 怪物、特殊攻击、掉落组与地图生成：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/monsters-and-mapgen/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/monsters-and-mapgen/)
+  - NPC Dialogue Trees, Factions, Camps & Missions / NPC 对话树、阵营、营地与任务：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/dialogue-and-missions/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/dialogue-and-missions/)
+  - Event Hooks, Interception, State & Co-op Multiplayer / 事件钩子、交互拦截、持久状态与多人协同：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/hooks-state-and-coop/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/hooks-state-and-coop/)
+  - Migrating CDDA JSON + EOC to CCB Lua Platform v1 / CDDA JSON + EOC 迁入 CCB Lua 速查表：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/cdda-eoc-migration/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/cdda-eoc-migration/)
+- 7-Volume API Reference / 七卷 API 参考手册：
+  - Entrypoint and Core Types / 入口与核心类型：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/entrypoint-and-core/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/entrypoint-and-core/)
+  - Content Definitions and Builders (`ccb.content`) / 内容定义与构建器：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/content/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/content/)
+  - Runtime and Event Hooks (`ccb.runtime`) / 运行时与事件钩子：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/runtime-and-events/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/runtime-and-events/)
+  - Domain Services (`ccb.services`) / 领域服务接口：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/services/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/services/)
+  - NPC Dialogue System (`ccb.dialogue`) / NPC 对话系统：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/dialogue/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/dialogue/)
+  - State, Tasks, and Presentation / 状态、任务与界面表现：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/state-tasks-presentation/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/state-tasks-presentation/)
+  - Complete Class and Function Index / 完整类与函数索引：[中文](https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/class-index/) · [English](https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/class-index/)
+
 Additional local checks: `node --test tests/test_site.cjs` and `lua tests/test_examples.lua`.
 The Lua test uses fake services for behavior checks; real-game evidence is recorded separately in [acceptance-v1.md](docs/acceptance-v1.md).

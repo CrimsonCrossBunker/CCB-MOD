@@ -13,7 +13,8 @@
       <a class="brand" href="https://crimsoncrossbunker.github.io/">CCB MOD</a>
       <div class="links">
         <a href="https://crimsoncrossbunker.github.io/" data-i18n="mainSite">主站</a>
-        <a href="https://crimsoncrossbunker.github.io/CCB-Docs/" data-i18n="docs">文档</a>
+        <a href="https://crimsoncrossbunker.github.io/CCB-Docs/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/" data-i18n="docs">文档</a>
+        <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/overview/" data-i18n="luaDocs">Lua v1 文档</a>
         <a href="https://crimsoncrossbunker.github.io/CCB-GUIDE/" data-i18n="guide">数据百科</a>
         <a href="submit.html" data-i18n="contribute">申请收录</a>
         <a href="https://github.com/CrimsonCrossBunker/CCB-MOD/blob/main/docs/api.md">API</a>
@@ -33,6 +34,7 @@
     <div class="actions intro-actions">
       <a class="primary" href="https://crimsoncrossbunker.github.io/mods" id="play-link" data-i18n="startPlaying">下载启动器 / 安装说明</a>
       <a href="submit.html" data-i18n="contribute">申请收录</a>
+      <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/overview/" data-i18n="luaQuickstart">Lua Platform v1 入门</a>
     </div>
     <details class="help">
       <summary data-i18n="howToPlay">安装了，怎样开始玩？</summary>
@@ -43,6 +45,36 @@
         <li data-i18n="play4">按每张卡片里的“怎么玩”确认效果。不要直接在重要存档里试装或移除 MOD。</li>
       </ol>
       <p data-i18n="trust">Lua MOD 是受信任的本地代码，不是安全沙箱。只安装你信任的来源；“收录”和“已验证”都不代表安全保证。</p>
+    </details>
+    <details class="help" id="lua-docs">
+      <summary data-i18n="devDocs">想自己制作 CCB MOD？Lua Platform v1 开发文档</summary>
+      <p data-i18n="devFormat">CCB 标准 MOD 格式为 Lua Platform v1（入口 main.lua + 可选 mod.lua 的 ccb.ModDefinition，lua_api: 1）；modinfo.json 仅保留用于历史纯静态数据兼容，EOC 与 Lua v5 已退役。</p>
+      <ul>
+        <li>
+          <strong data-i18n="docQuickstartGroup">快速入门与架构：</strong>
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/overview/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/overview/" data-i18n="docOverview">从零到运行（Quickstart）</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/lifecycle-and-architecture/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/lifecycle-and-architecture/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/lifecycle-and-architecture/" data-i18n="docLifecycle">两阶段生命周期与运行时架构</a>
+        </li>
+        <li>
+          <strong data-i18n="docCookbookGroup">Cookbook 实战指南：</strong>
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/items-and-recipes/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/items-and-recipes/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/items-and-recipes/" data-i18n="docCookItems">物品、护甲、多口袋与配方/建造</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/active-items-buffs-and-tasks/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/active-items-buffs-and-tasks/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/active-items-buffs-and-tasks/" data-i18n="docCookActive">主动道具、增益效果、突变、CBM、法术与定时任务</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/monsters-and-mapgen/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/monsters-and-mapgen/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/monsters-and-mapgen/" data-i18n="docCookMonsters">怪物、特殊攻击、掉落组与地图生成</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/dialogue-and-missions/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/dialogue-and-missions/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/dialogue-and-missions/" data-i18n="docCookDialogue">NPC 对话树、阵营、营地与任务</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/hooks-state-and-coop/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/hooks-state-and-coop/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/hooks-state-and-coop/" data-i18n="docCookHooks">事件钩子、交互拦截、持久状态与多人协同</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/cdda-eoc-migration/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/cookbook/cdda-eoc-migration/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/cookbook/cdda-eoc-migration/" data-i18n="docCookMigration">CDDA JSON + EOC 迁入 CCB Lua 速查表</a>
+        </li>
+        <li>
+          <strong data-i18n="docRefGroup">七卷 API 参考：</strong>
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/entrypoint-and-core/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/entrypoint-and-core/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/entrypoint-and-core/" data-i18n="docRefEntry">入口与核心类型</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/content/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/content/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/content/" data-i18n="docRefContent">内容定义与构建器 (ccb.content)</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/runtime-and-events/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/runtime-and-events/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/runtime-and-events/" data-i18n="docRefRuntime">运行时与事件钩子 (ccb.runtime)</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/services/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/services/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/services/" data-i18n="docRefServices">领域服务接口 (ccb.services)</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/dialogue/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/dialogue/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/dialogue/" data-i18n="docRefDialogue">NPC 对话系统 (ccb.dialogue)</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/state-tasks-presentation/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/state-tasks-presentation/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/state-tasks-presentation/" data-i18n="docRefState">状态、任务与界面表现</a> ·
+          <a href="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/class-index/" data-href-zh="https://crimsoncrossbunker.github.io/CCB-Docs/api/lua/v1/reference/class-index/" data-href-en="https://crimsoncrossbunker.github.io/CCB-Docs/en/api/lua/v1/reference/class-index/" data-i18n="docRefIndex">完整类与函数索引</a>
+        </li>
+      </ul>
     </details>
     <section class="toolbar" aria-label="Catalog filters">
       <label>
